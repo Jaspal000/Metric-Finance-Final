@@ -34,7 +34,7 @@ export function AppRoutes() {
         <div className="flex-1 w-full">
           <Suspense
             fallback={
-              <div className="metric-container py-16 text-center text-slate-500" aria-busy="true">
+              <div className="mf-bleed py-16 text-center text-slate-500" aria-busy="true">
                 Loading…
               </div>
             }

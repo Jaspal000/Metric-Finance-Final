@@ -299,7 +299,7 @@ const CalculatorPage: React.FC = () => {
       <main>
         {/* Breadcrumb */}
         <div className="bg-slate-50 border-b border-slate-200">
-          <div className="metric-container py-4">
+          <div className="mf-bleed py-4">
             <nav className="flex items-center gap-2 text-sm">
               <Link to="/" className="text-slate-500 hover:text-slate-700">Home</Link>
               <ChevronRight className="w-4 h-4 text-slate-400" />
@@ -314,7 +314,7 @@ const CalculatorPage: React.FC = () => {
 
         {/* Hero */}
         <section className="bg-white py-3 md:py-4">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-50 rounded-full mb-3">
                 <Calculator className="w-4 h-4 text-blue-600" />
@@ -334,7 +334,7 @@ const CalculatorPage: React.FC = () => {
 
         {/* Calculator */}
         <section className="py-6 md:py-10 bg-slate-50">
-          <div className="metric-container">
+          <div className="mf-bleed">
             {CalculatorComponent && (
               <Suspense
                 fallback={
@@ -351,7 +351,7 @@ const CalculatorPage: React.FC = () => {
 
         {/* How It Works */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6 text-center">
                 How It Works
@@ -364,7 +364,8 @@ const CalculatorPage: React.FC = () => {
                   <p className="text-slate-600 leading-relaxed">{calculator.howItWorks}</p>
                 </div>
               )}
-              <div className="grid md:grid-cols-3 gap-8">
+            </div>
+            <div className="grid md:grid-cols-3 gap-8">
                 <div className="text-center">
                   <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-xl font-bold text-blue-600">1</span>
@@ -393,14 +394,13 @@ const CalculatorPage: React.FC = () => {
                   </p>
                 </div>
               </div>
-            </div>
           </div>
         </section>
 
         {/* FAQ */}
         {faqs.length > 0 && (
           <section className="metric-section bg-slate-50">
-            <div className="metric-container">
+            <div className="mf-bleed">
               <div className="max-w-3xl mx-auto">
                 <FAQ faqs={faqs} />
               </div>
@@ -411,7 +411,7 @@ const CalculatorPage: React.FC = () => {
         {/* Related Calculators */}
         {relatedCalculators.length > 0 && (
           <section className="metric-section bg-white">
-            <div className="metric-container">
+            <div className="mf-bleed">
               <h2 className="text-2xl font-bold text-slate-900 mb-8">
                 Related Calculators
               </h2>

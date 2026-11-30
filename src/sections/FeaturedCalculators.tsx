@@ -42,7 +42,7 @@ const FeaturedCalculators: React.FC = () => {
 
   return (
     <section id="all-calculators" className="metric-section bg-[#f8fafc]">
-      <div className="metric-container">
+      <div className="mf-bleed">
         {/* Section Header */}
         <div className="text-center mb-6">
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">
@@ -63,7 +63,7 @@ const FeaturedCalculators: React.FC = () => {
 
         {/* Calculator Grid with Fade Transition */}
         <div 
-          className={`grid md:grid-cols-2 lg:grid-cols-3 gap-6 fade-transition ${isFading ? 'opacity-0' : 'opacity-100'}`}
+          className={`grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-6 fade-transition ${isFading ? 'opacity-0' : 'opacity-100'}`}
           role="tabpanel"
           id={`region-panel-${activeRegion}`}
           style={{ contentVisibility: 'auto' }}

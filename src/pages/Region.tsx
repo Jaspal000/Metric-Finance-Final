@@ -59,7 +59,7 @@ const Region: React.FC = () => {
       <main>
         {/* Hero */}
         <section className="bg-slate-900 py-12 md:py-16">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full mb-4">
                 <Globe className="w-4 h-4 text-blue-400" />
@@ -79,7 +79,7 @@ const Region: React.FC = () => {
 
         {/* Calculators Grid */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="flex items-center justify-between mb-6">
               <h2 className="text-2xl font-bold text-slate-900">
                 Available Calculators
@@ -89,7 +89,7 @@ const Region: React.FC = () => {
               </span>
             </div>
             
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-6">
               {calculators.map((calculator) => (
                 <CalculatorCard 
                   key={calculator.id} 
@@ -103,7 +103,7 @@ const Region: React.FC = () => {
 
         {/* Related Resources */}
         <section className="metric-section bg-slate-50">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <h2 className="text-2xl font-bold text-slate-900 mb-6">
               Related Resources
             </h2>

@@ -16,7 +16,7 @@ const Disclaimer: React.FC = () => {
       
       <main>
         <section className="bg-amber-600 py-16 md:py-24">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="flex items-center gap-4 mb-6">
               <AlertTriangle className="w-10 h-10 text-white" />
               <h1 className="text-4xl md:text-5xl font-bold text-white">
@@ -30,7 +30,7 @@ const Disclaimer: React.FC = () => {
         </section>
 
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto">
               {/* Important Notice */}
               <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-8">

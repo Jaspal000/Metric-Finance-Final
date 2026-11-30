@@ -18,7 +18,7 @@ const About: React.FC = () => {
       <main>
         {/* Hero */}
         <section className="bg-slate-900 py-16 md:py-24">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl">
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
                 About Metric Finance
@@ -34,7 +34,7 @@ const About: React.FC = () => {
 
         {/* Our Story */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Story</h2>
               <div className="prose prose-lg text-slate-600">
@@ -62,7 +62,7 @@ const About: React.FC = () => {
 
         {/* Values */}
         <section className="metric-section bg-slate-50">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">
               Our Values
             </h2>
@@ -112,9 +112,9 @@ const About: React.FC = () => {
 
         {/* Stats */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="bg-slate-900 rounded-2xl p-8 md:p-12">
-              <div className="grid md:grid-cols-4 gap-8 text-center">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
                 <div>
                   <p className="text-4xl md:text-5xl font-bold text-white mb-2">10+</p>
                   <p className="text-slate-400">Free Calculators</p>
@@ -138,7 +138,7 @@ const About: React.FC = () => {
 
         {/* Contact CTA */}
         <section className="metric-section bg-slate-50">
-          <div className="metric-container text-center">
+          <div className="mf-bleed text-center">
             <h2 className="text-3xl font-bold text-slate-900 mb-4">
               Have Questions?
             </h2>

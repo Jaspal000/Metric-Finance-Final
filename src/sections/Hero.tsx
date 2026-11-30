@@ -96,7 +96,7 @@ const Hero: React.FC = () => {
       </div>
 
       {/* Content */}
-      <div className="metric-container relative z-10">
+      <div className="mf-bleed relative z-10">
         <div className="py-6 md:py-8 lg:py-10">
           <div className="max-w-4xl mx-auto text-center">
             {/* "Institutional Grade" Badge */}

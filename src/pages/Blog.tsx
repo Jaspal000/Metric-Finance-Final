@@ -28,7 +28,7 @@ const Blog: React.FC = () => {
       <main>
         {/* Hero */}
         <section className="bg-slate-900 py-16 md:py-24">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl">
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
                 Financial Insights & Guides
@@ -43,7 +43,7 @@ const Blog: React.FC = () => {
 
         {/* Categories */}
         <section className="bg-white border-b border-slate-200">
-          <div className="metric-container py-6">
+          <div className="mf-bleed py-6">
             <div className="flex flex-wrap gap-3">
               <Link
                 to="/blog"
@@ -66,8 +66,8 @@ const Blog: React.FC = () => {
 
         {/* Blog Posts */}
         <section className="metric-section bg-slate-50">
-          <div className="metric-container">
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mf-bleed">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
               {posts.map((post) => (
                 <article
                   key={post.slug}
@@ -119,7 +119,7 @@ const Blog: React.FC = () => {
 
         {/* Newsletter CTA */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="bg-slate-900 rounded-2xl p-8 md:p-12 text-center">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
                 Get Financial Tips Delivered

@@ -29,7 +29,7 @@ export const SocialSecurityCalculator: React.FC = () => {
 
   return (
     <div className="space-y-8">
-      <div className="grid lg:grid-cols-2 gap-4">
+      <div className="grid lg:grid-cols-2 gap-4 xl:gap-8">
         <div className="metric-card p-6">
           <h3 className="text-lg font-semibold text-slate-900 mb-6">Benefit Details</h3>
           <div className="space-y-5">

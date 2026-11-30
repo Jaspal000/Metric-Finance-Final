@@ -15,7 +15,7 @@ const Privacy: React.FC = () => {
       
       <main>
         <section className="bg-slate-900 py-16 md:py-24">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
               Privacy Policy
             </h1>
@@ -26,7 +26,7 @@ const Privacy: React.FC = () => {
         </section>
 
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto prose prose-lg">
               <h2 className="text-2xl font-bold text-slate-900 mb-4">Introduction</h2>
               <p className="text-slate-600 mb-6">

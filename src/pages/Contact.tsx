@@ -53,7 +53,7 @@ const Contact: React.FC = () => {
       <main>
         {/* Hero */}
         <section className="bg-slate-900 py-16 md:py-24">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl">
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
                 Contact Us
@@ -68,7 +68,7 @@ const Contact: React.FC = () => {
 
         {/* Contact Form */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="grid lg:grid-cols-2 gap-12">
               {/* Form */}
               <div>

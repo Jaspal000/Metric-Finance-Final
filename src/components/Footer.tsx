@@ -81,7 +81,7 @@ const Footer: React.FC = () => {
       </div>
 
       {/* Email Subscription */}
-      <div className="metric-container py-12 border-b border-slate-200 relative z-10">
+      <div className="mf-bleed py-12 border-b border-slate-200 relative z-10">
         <div className="max-w-xl mx-auto text-center">
           <h3 className="text-xl font-bold text-slate-950 mb-2">
             Get Financial Tips & Updates
@@ -144,7 +144,7 @@ const Footer: React.FC = () => {
       </div>
 
       {/* Main Footer */}
-      <div className="metric-container py-12 relative z-10">
+      <div className="mf-bleed py-12 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
           {/* Brand Column - Upscaled Logo (25% larger) */}
           <div className="col-span-2 flex flex-col gap-y-4">
@@ -187,7 +187,7 @@ const Footer: React.FC = () => {
 
       {/* Disclaimer */}
       <div className="bg-slate-50 border-t border-slate-200 relative z-10">
-        <div className="metric-container py-6">
+        <div className="mf-bleed py-6">
           <p className="text-xs text-slate-500 text-center">
             <strong>Disclaimer:</strong> All calculations are estimates for informational purposes only 
             and do not constitute financial advice. Please consult a qualified financial advisor 

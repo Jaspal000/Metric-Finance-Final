@@ -132,7 +132,7 @@ const BlogPost: React.FC = () => {
       <main>
         {/* Back Link */}
         <div className="bg-slate-50 border-b border-slate-200">
-          <div className="metric-container py-4">
+          <div className="mf-bleed py-4">
             <Link
               to="/blog"
               className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 transition-colors"
@@ -145,7 +145,7 @@ const BlogPost: React.FC = () => {
 
         {/* Article Header */}
         <section className="bg-white py-12 md:py-16">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto">
               <div className="flex items-center gap-4 mb-6">
                 <span className="px-3 py-1 bg-blue-50 text-blue-700 text-sm font-medium rounded-full">
@@ -181,7 +181,7 @@ const BlogPost: React.FC = () => {
 
         {/* Article Content */}
         <section className="metric-section bg-white">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="max-w-3xl mx-auto">
               <div className="prose prose-lg max-w-none">
                 {renderContent(post.content)}
@@ -206,7 +206,7 @@ const BlogPost: React.FC = () => {
 
         {/* Related Posts */}
         <section className="metric-section bg-slate-50">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <h2 className="text-2xl font-bold text-slate-900 mb-8">
               More Articles
             </h2>

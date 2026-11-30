@@ -26,7 +26,7 @@ const CompoundInterestCalculator: React.FC = () => {
 
   return (
     <div className="space-y-8">
-      <div className="grid lg:grid-cols-2 gap-4">
+      <div className="grid lg:grid-cols-2 gap-4 xl:gap-8">
         <div className="metric-card p-6">
           <h2 className="text-xl font-semibold text-slate-900 mb-6 flex items-center gap-2">
             <TrendingUp className="w-5 h-5 text-blue-600" />
@@ -171,7 +171,7 @@ const CompoundInterestCalculator: React.FC = () => {
                   <h3 className="text-lg font-semibold text-slate-900 mb-4">
                     Year-by-Year Growth
                   </h3>
-                  <div className="max-h-64 overflow-y-auto">
+                  <div className="max-h-64 overflow-y-auto overflow-x-auto">
                     <table className="w-full text-sm">
                       <thead className="bg-slate-50 sticky top-0">
                         <tr>

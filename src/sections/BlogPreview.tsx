@@ -8,7 +8,7 @@ const BlogPreview: React.FC = () => {
 
   return (
     <section className="metric-section bg-white">
-      <div className="metric-container">
+      <div className="mf-bleed">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-8">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">
@@ -27,7 +27,7 @@ const BlogPreview: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
           {posts.map((post) => (
             <article
               key={post.slug}

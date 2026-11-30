@@ -72,8 +72,23 @@ body {
 }
 
 @layer components {
+  /* FULL HORIZONTAL BLEED layout shell — the one shared layout rule for the
+     whole site. Content spans the full viewport width at every breakpoint;
+     only the inline padding breathes, scaling with viewport width on one
+     coherent scale: 1rem (16px) on mobile, ~2rem at tablet (768px),
+     ~3.2rem at PC (1280px), capped at 4.5rem (72px) on ultrawide.
+     No page or component may invent its own max-width container. */
+  .mf-bleed {
+    width: 100%;
+    padding-left: clamp(1rem, 4vw, 4.5rem);
+    padding-right: clamp(1rem, 4vw, 4.5rem);
+  }
+
+  /* Backwards-compatible alias — identical bleed rule (legacy class name). */
   .metric-container {
-    @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+    width: 100%;
+    padding-left: clamp(1rem, 4vw, 4.5rem);
+    padding-right: clamp(1rem, 4vw, 4.5rem);
   }
   
   .metric-section {

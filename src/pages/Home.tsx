@@ -24,7 +24,7 @@ const Home: React.FC = () => {
         
         {/* Features Section */}
         <section className="metric-section bg-white border-t border-slate-200">
-          <div className="metric-container">
+          <div className="mf-bleed">
             <div className="text-center mb-10">
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">
                 Why Choose Metric Finance?
@@ -106,7 +106,7 @@ const Home: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-radial from-white/80 via-white/85 to-white/90"></div>
 
           {/* Content */}
-          <div className="relative z-10 metric-container text-center">
+          <div className="relative z-10 mf-bleed text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4 leading-tight">
               Ready to Make Smarter Financial Decisions?
             </h2>
