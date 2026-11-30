@@ -7,6 +7,7 @@
  * with canonicals rooted at the GitHub Pages deployment base.
  */
 import { calculators, regions } from './data/regions';
+import { blogPosts } from './data/blog';
 import type { Region } from './types';
 import {
   SITE_URL,
@@ -109,7 +110,7 @@ for (const calc of calculators) {
   );
 }
 
-// Blog index (individual posts stay client-rendered under the SPA fallback)
+// Blog index
 routes.push(
   buildRoute(
     '/blog',
@@ -126,6 +127,46 @@ routes.push(
     ]
   )
 );
+
+// Individual blog posts — prerendered with the same SEO + Article schema
+// the BlogPost page sets client-side, so crawlers get full static HTML.
+for (const post of blogPosts) {
+  const path = `/blog/${post.slug}`;
+  const canonical = `${SITE_URL}${path}`;
+  routes.push(
+    buildRoute(
+      path,
+      {
+        title: `${post.title} | Metric Finance Blog`,
+        description: post.excerpt,
+        canonical,
+        ogType: 'article',
+        twitterCard: 'summary_large_image',
+      },
+      [
+        generateBreadcrumbSchema([
+          { name: 'Home', url: `${SITE_URL}/` },
+          { name: 'Blog', url: `${SITE_URL}/blog` },
+          { name: post.title, url: canonical },
+        ]),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: post.title,
+          description: post.excerpt,
+          author: { '@type': 'Organization', name: post.author },
+          datePublished: post.publishedAt,
+          dateModified: post.publishedAt,
+          publisher: {
+            '@type': 'Organization',
+            name: 'Metric Finance',
+            logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+          },
+        },
+      ]
+    )
+  );
+}
 
 // Static pages
 routes.push(

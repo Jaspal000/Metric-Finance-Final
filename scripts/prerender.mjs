@@ -49,7 +49,7 @@ for (const route of prerenderRoutes) {
   console.log(`prerendered ${route.path} -> ${outFile.replace(dist, 'dist')} (${page.length} bytes)`);
 }
 
-// SPA fallback for non-prerendered routes (e.g. /blog/:slug) on GitHub Pages.
+// SPA fallback for any non-prerendered/unknown route on GitHub Pages.
 writeFileSync(join(dist, '404.html'), homeHtml);
 
 // sitemap.xml
