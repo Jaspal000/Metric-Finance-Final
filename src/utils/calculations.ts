@@ -51,13 +51,19 @@ export const calculateMortgage = (input: MortgageInput): MortgageResult => {
 };
 
 // 401(k) Calculator
+// Monthly compounding model (matches the fin-calculators static formula):
+// each year's employee contribution and employer match are computed from that
+// year's salary, split evenly across the 12 months, and the balance compounds
+// monthly at annualReturn/12 — each month's contributions are added after that
+// month's growth. Salary grows once per year, after that year's 12 months.
 export const calculate401k = (input: FourOhOneKInput): FourOhOneKResult => {
   const yearsToRetirement = input.retirementAge - input.currentAge;
+  const monthlyRate = (input.annualReturn / 100) / 12;
   let balance = input.currentBalance;
   let totalContributions = 0;
   let employerContributions = 0;
   let salary = input.currentSalary;
-  
+
   for (let year = 1; year <= yearsToRetirement; year++) {
     const employeeContribution = salary * (input.contributionPercent / 100);
     const maxMatchable = salary * (input.employerMatchLimit / 100);
@@ -65,13 +71,17 @@ export const calculate401k = (input: FourOhOneKInput): FourOhOneKResult => {
       employeeContribution * (input.employerMatchPercent / 100),
       maxMatchable * (input.employerMatchPercent / 100)
     );
-    
+
     totalContributions += employeeContribution;
     employerContributions += employerMatch;
-    
-    const yearContributions = employeeContribution + employerMatch;
-    balance = (balance + yearContributions) * (1 + input.annualReturn / 100);
-    
+
+    const monthlyEmployeeContribution = employeeContribution / 12;
+    const monthlyEmployerContribution = employerMatch / 12;
+
+    for (let month = 0; month < 12; month++) {
+      balance = balance * (1 + monthlyRate) + monthlyEmployeeContribution + monthlyEmployerContribution;
+    }
+
     salary = salary * (1 + input.salaryIncrease / 100);
   }
   

@@ -1,5 +1,8 @@
 import type { SEOData, FAQ } from '@/types';
 
+/** Canonical base URL of the deployed site (GitHub Pages subpath). */
+export const SITE_URL = 'https://jaspal000.github.io/metric-finance';
+
 export const generateMetaTags = (seo: SEOData): string => {
   const tags = [
     `<title>${seo.title}</title>`,
@@ -69,8 +72,8 @@ export const generateOrganizationSchema = (): object => {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Metric Finance',
-    url: 'https://metricfinance.com',
-    logo: 'https://metricfinance.com/logo.png',
+    url: `${SITE_URL}/`,
+    logo: `${SITE_URL}/logo.png`,
     description: 'Precision-driven financial decision tools. Free calculators for mortgages, taxes, retirement, and investments.',
     sameAs: [
       'https://twitter.com/metricfinance',
@@ -82,7 +85,7 @@ export const generateOrganizationSchema = (): object => {
 export const defaultSEO: SEOData = {
   title: 'Metric Finance | Free Financial Calculators for Smarter Decisions',
   description: 'Plan mortgages, taxes, retirement, and investments with accurate, instant financial calculators. 100% free, no signup required.',
-  canonical: 'https://metricfinance.com',
+  canonical: `${SITE_URL}/`,
   ogType: 'website',
   twitterCard: 'summary_large_image',
 };
@@ -94,7 +97,7 @@ export const getCalculatorSEO = (
 ): SEOData => ({
   title: `${name} | Metric Finance`,
   description: `Free ${name.toLowerCase()}. Calculate accurately and instantly with Metric Finance's professional financial tools. No signup required.`,
-  canonical: `https://metricfinance.com/${region}/${slug}`,
+  canonical: `${SITE_URL}/${region}/${slug}`,
   ogType: 'website',
   twitterCard: 'summary_large_image',
 });

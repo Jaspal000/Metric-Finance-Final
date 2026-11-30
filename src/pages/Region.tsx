@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import { CalculatorCard } from '@/components/CalculatorCard';
 import { SEO } from '@/components/SEO';
 import { getCalculatorsByRegion, regions } from '@/data/regions';
@@ -8,8 +8,10 @@ import { ArrowRight, Globe, FileText, TrendingUp } from 'lucide-react';
 import { generateBreadcrumbSchema } from '@/utils/seo';
 
 const Region: React.FC = () => {
-  const { region } = useParams<{ region: string }>();
-  const regionCode = (region || 'us') as RegionType;
+  // Routes are literal paths (/us, /uk, /ca, /au) with no :region param,
+  // so derive the region from the URL path itself.
+  const { pathname } = useLocation();
+  const regionCode = (pathname.split('/').filter(Boolean).pop() || 'us') as RegionType;
   
   const calculators = getCalculatorsByRegion(regionCode);
   const regionConfig = regions[regionCode];
@@ -21,12 +23,12 @@ const Region: React.FC = () => {
   const seo = {
     title: `Financial Calculators for ${regionConfig.name} | Metric Finance`,
     description: `Free financial calculators for ${regionConfig.name}. Calculate mortgages, taxes, retirement, and more with accurate, instant tools.`,
-    canonical: `https://metricfinance.com/${regionCode}`,
+    canonical: `https://jaspal000.github.io/metric-finance/${regionCode}`,
   };
 
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: 'Home', url: 'https://metricfinance.com/' },
-    { name: regionConfig.name, url: `https://metricfinance.com/${regionCode}` },
+    { name: 'Home', url: 'https://jaspal000.github.io/metric-finance/' },
+    { name: regionConfig.name, url: `https://jaspal000.github.io/metric-finance/${regionCode}` },
   ]);
 
   const regionContent: Record<RegionType, { title: string; description: string }> = {

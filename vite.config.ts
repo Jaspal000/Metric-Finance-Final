@@ -5,7 +5,7 @@ import { defineConfig } from "vite"
 // https://vite.dev/config
 // Brand refresh: larger logos, upgraded flags, full-bleed mobile grid
 export default defineConfig({
-  base: '/',
+  base: '/metric-finance/',
   plugins: [react()],
   resolve: {
     alias: {

@@ -17,14 +17,14 @@ const BlogPost: React.FC = () => {
   const seo = {
     title: `${post.title} | Metric Finance Blog`,
     description: post.excerpt,
-    canonical: `https://metricfinance.com/blog/${post.slug}`,
+    canonical: `https://jaspal000.github.io/metric-finance/blog/${post.slug}`,
     ogType: 'article',
   };
 
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: 'Home', url: 'https://metricfinance.com/' },
-    { name: 'Blog', url: 'https://metricfinance.com/blog' },
-    { name: post.title, url: `https://metricfinance.com/blog/${post.slug}` },
+    { name: 'Home', url: 'https://jaspal000.github.io/metric-finance/' },
+    { name: 'Blog', url: 'https://jaspal000.github.io/metric-finance/blog' },
+    { name: post.title, url: `https://jaspal000.github.io/metric-finance/blog/${post.slug}` },
   ]);
 
   const articleSchema = {
@@ -43,7 +43,7 @@ const BlogPost: React.FC = () => {
       name: 'Metric Finance',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://metricfinance.com/logo.png',
+        url: 'https://jaspal000.github.io/metric-finance/logo.png',
       },
     },
   };

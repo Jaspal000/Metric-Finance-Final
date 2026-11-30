@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Home, PiggyBank, FileText, DollarSign, Activity, TrendingUp, Car, Building, Calculator as CalculatorIcon } from 'lucide-react';
+import { ArrowRight, Home, PiggyBank, FileText, DollarSign, Activity, TrendingUp, TrendingDown, Car, Building, Calculator as CalculatorIcon, Coins, Calendar, Briefcase, Landmark, Wallet, CreditCard, Target, Umbrella, Scale, Banknote, Shield, Percent, Receipt } from 'lucide-react';
 import type { Calculator } from '@/types';
 
 interface CalculatorCardProps {
@@ -14,8 +14,22 @@ const iconMap: Record<string, React.ElementType> = {
   DollarSign,
   Activity,
   TrendingUp,
+  TrendingDown,
   Car,
   Building,
+  Coins,
+  Calendar,
+  Briefcase,
+  Landmark,
+  Wallet,
+  CreditCard,
+  Target,
+  Umbrella,
+  Scale,
+  Banknote,
+  Shield,
+  Percent,
+  Receipt,
 };
 
 // Category color mapping for high-contrast badges
@@ -28,6 +42,8 @@ const categoryColors: Record<string, { bg: string; text: string; border: string 
   'Health': { bg: 'bg-rose-100', text: 'text-rose-700', border: 'border-rose-200' },
   'Investing': { bg: 'bg-violet-100', text: 'text-violet-700', border: 'border-violet-200' },
   'Auto': { bg: 'bg-cyan-100', text: 'text-cyan-700', border: 'border-cyan-200' },
+  'Loans': { bg: 'bg-sky-100', text: 'text-sky-700', border: 'border-sky-200' },
+  'Personal Finance': { bg: 'bg-fuchsia-100', text: 'text-fuchsia-700', border: 'border-fuchsia-200' },
 };
 
 export const CalculatorCard: React.FC<CalculatorCardProps> = ({ 

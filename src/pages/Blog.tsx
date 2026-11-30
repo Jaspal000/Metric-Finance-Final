@@ -13,12 +13,12 @@ const Blog: React.FC = () => {
   const seo = {
     title: 'Financial Insights & Guides | Metric Finance Blog',
     description: 'Expert articles on mortgages, retirement planning, taxes, and personal finance. Make smarter financial decisions with Metric Finance.',
-    canonical: 'https://metricfinance.com/blog',
+    canonical: 'https://jaspal000.github.io/metric-finance/blog',
   };
 
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: 'Home', url: 'https://metricfinance.com/' },
-    { name: 'Blog', url: 'https://metricfinance.com/blog' },
+    { name: 'Home', url: 'https://jaspal000.github.io/metric-finance/' },
+    { name: 'Blog', url: 'https://jaspal000.github.io/metric-finance/blog' },
   ]);
 
   return (

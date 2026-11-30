@@ -21,6 +21,7 @@ export interface Calculator {
   icon: string;
   metaTitle: string;
   metaDescription: string;
+  howItWorks?: string;
 }
 
 // Mortgage Calculator
